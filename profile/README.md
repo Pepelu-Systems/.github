@@ -56,4 +56,3 @@ Current discovery priorities:
 - **Website:** https://pepelusystems.com
 - **GitHub:** https://github.com/Pepelu-Systems
 - **GitLab:** https://gitlab.com/Pepelu-Systems
-```
